@@ -1,0 +1,978 @@
+{
+ "AD": {
+  "places": 114,
+  "bytes": 2942
+ },
+ "AE": {
+  "places": 4485,
+  "bytes": 80442
+ },
+ "AF": {
+  "places": 5795,
+  "bytes": 98598
+ },
+ "AG": {
+  "places": 160,
+  "bytes": 3860
+ },
+ "AI": {
+  "places": 18,
+  "bytes": 605
+ },
+ "AL": {
+  "places": 2924,
+  "bytes": 61063
+ },
+ "AM": {
+  "places": 2052,
+  "bytes": 50511
+ },
+ "AO": {
+  "places": 2118,
+  "bytes": 52652
+ },
+ "AQ": {
+  "places": 17,
+  "bytes": 704
+ },
+ "AR": {
+  "places": 42671,
+  "bytes": 1055028
+ },
+ "AS": {
+  "places": 68,
+  "bytes": 1592
+ },
+ "AT": {
+  "places": 23885,
+  "bytes": 499917
+ },
+ "AU": {
+  "places": 22757,
+  "bytes": 546015
+ },
+ "AW": {
+  "places": 130,
+  "bytes": 3173
+ },
+ "AX": {
+  "places": 81,
+  "bytes": 2045
+ },
+ "AZ": {
+  "places": 5695,
+  "bytes": 132754
+ },
+ "BA": {
+  "places": 5806,
+  "bytes": 119241
+ },
+ "BB": {
+  "places": 429,
+  "bytes": 10585
+ },
+ "BD": {
+  "places": 26089,
+  "bytes": 665409
+ },
+ "BE": {
+  "places": 20819,
+  "bytes": 473084
+ },
+ "BF": {
+  "places": 9605,
+  "bytes": 165010
+ },
+ "BG": {
+  "places": 6940,
+  "bytes": 158281
+ },
+ "BH": {
+  "places": 1105,
+  "bytes": 23797
+ },
+ "BI": {
+  "places": 1810,
+  "bytes": 36786
+ },
+ "BJ": {
+  "places": 4693,
+  "bytes": 98725
+ },
+ "BL": {
+  "places": 14,
+  "bytes": 541
+ },
+ "BM": {
+  "places": 154,
+  "bytes": 4100
+ },
+ "BN": {
+  "places": 471,
+  "bytes": 11728
+ },
+ "BO": {
+  "places": 13696,
+  "bytes": 307752
+ },
+ "BR": {
+  "places": 128852,
+  "bytes": 3065601
+ },
+ "BS": {
+  "places": 467,
+  "bytes": 11854
+ },
+ "BT": {
+  "places": 1264,
+  "bytes": 27827
+ },
+ "BW": {
+  "places": 895,
+  "bytes": 21067
+ },
+ "BY": {
+  "places": 9261,
+  "bytes": 226132
+ },
+ "BZ": {
+  "places": 876,
+  "bytes": 20626
+ },
+ "CA": {
+  "places": 37508,
+  "bytes": 902878
+ },
+ "CD": {
+  "places": 13552,
+  "bytes": 274515
+ },
+ "CF": {
+  "places": 1558,
+  "bytes": 31577
+ },
+ "CG": {
+  "places": 1099,
+  "bytes": 26117
+ },
+ "CH": {
+  "places": 17257,
+  "bytes": 384388
+ },
+ "CI": {
+  "places": 7459,
+  "bytes": 161090
+ },
+ "CK": {
+  "places": 63,
+  "bytes": 1627
+ },
+ "CL": {
+  "places": 17982,
+  "bytes": 441350
+ },
+ "CM": {
+  "places": 7863,
+  "bytes": 173139
+ },
+ "CN": {
+  "places": 111556,
+  "bytes": 2699305
+ },
+ "CNM": {
+  "places": 763,
+  "bytes": 19855
+ },
+ "CO": {
+  "places": 44357,
+  "bytes": 960430
+ },
+ "CR": {
+  "places": 8844,
+  "bytes": 195077
+ },
+ "CU": {
+  "places": 5659,
+  "bytes": 131073
+ },
+ "CV": {
+  "places": 500,
+  "bytes": 11709
+ },
+ "CW": {
+  "places": 197,
+  "bytes": 4819
+ },
+ "CY": {
+  "places": 2023,
+  "bytes": 47784
+ },
+ "CYN": {
+  "places": 1091,
+  "bytes": 26778
+ },
+ "CZ": {
+  "places": 20618,
+  "bytes": 422898
+ },
+ "DE": {
+  "places": 123455,
+  "bytes": 2754721
+ },
+ "DJ": {
+  "places": 293,
+  "bytes": 7190
+ },
+ "DK": {
+  "places": 7181,
+  "bytes": 156785
+ },
+ "DM": {
+  "places": 117,
+  "bytes": 2839
+ },
+ "DO": {
+  "places": 3285,
+  "bytes": 79367
+ },
+ "DZ": {
+  "places": 22165,
+  "bytes": 481260
+ },
+ "EC": {
+  "places": 16828,
+  "bytes": 409889
+ },
+ "EE": {
+  "places": 1551,
+  "bytes": 37471
+ },
+ "EG": {
+  "places": 5175,
+  "bytes": 112328
+ },
+ "EH": {
+  "places": 20,
+  "bytes": 814
+ },
+ "ER": {
+  "places": 675,
+  "bytes": 14757
+ },
+ "ES": {
+  "places": 69827,
+  "bytes": 1637039
+ },
+ "ESB": {
+  "places": 155,
+  "bytes": 4461
+ },
+ "ET": {
+  "places": 8688,
+  "bytes": 146046
+ },
+ "FI": {
+  "places": 7374,
+  "bytes": 170481
+ },
+ "FJ": {
+  "places": 522,
+  "bytes": 12131
+ },
+ "FK": {
+  "places": 11,
+  "bytes": 416
+ },
+ "FM": {
+  "places": 175,
+  "bytes": 4201
+ },
+ "FO": {
+  "places": 192,
+  "bytes": 4418
+ },
+ "FR": {
+  "places": 150894,
+  "bytes": 3221719
+ },
+ "GA": {
+  "places": 574,
+  "bytes": 15178
+ },
+ "GB": {
+  "places": 82019,
+  "bytes": 1853446
+ },
+ "GD": {
+  "places": 114,
+  "bytes": 2973
+ },
+ "GE": {
+  "places": 7244,
+  "bytes": 181595
+ },
+ "GG": {
+  "places": 81,
+  "bytes": 2173
+ },
+ "GH": {
+  "places": 10259,
+  "bytes": 222754
+ },
+ "GI": {
+  "places": 115,
+  "bytes": 3303
+ },
+ "GL": {
+  "places": 144,
+  "bytes": 3526
+ },
+ "GM": {
+  "places": 704,
+  "bytes": 15049
+ },
+ "GN": {
+  "places": 4282,
+  "bytes": 85907
+ },
+ "GQ": {
+  "places": 83,
+  "bytes": 2241
+ },
+ "GR": {
+  "places": 32848,
+  "bytes": 636990
+ },
+ "GS": {
+  "places": 1,
+  "bytes": 81
+ },
+ "GT": {
+  "places": 3404,
+  "bytes": 79310
+ },
+ "GU": {
+  "places": 128,
+  "bytes": 3336
+ },
+ "GW": {
+  "places": 116,
+  "bytes": 2849
+ },
+ "GY": {
+  "places": 916,
+  "bytes": 20983
+ },
+ "HK": {
+  "places": 2466,
+  "bytes": 83429
+ },
+ "HN": {
+  "places": 3211,
+  "bytes": 72663
+ },
+ "HR": {
+  "places": 9495,
+  "bytes": 205974
+ },
+ "HT": {
+  "places": 9179,
+  "bytes": 204812
+ },
+ "HU": {
+  "places": 14208,
+  "bytes": 313349
+ },
+ "ID": {
+  "places": 134420,
+  "bytes": 2592436
+ },
+ "IE": {
+  "places": 8513,
+  "bytes": 185244
+ },
+ "IL": {
+  "places": 9842,
+  "bytes": 205910
+ },
+ "IM": {
+  "places": 157,
+  "bytes": 3980
+ },
+ "IN": {
+  "places": 176865,
+  "bytes": 4061733
+ },
+ "IO": {
+  "places": 2,
+  "bytes": 128
+ },
+ "IQ": {
+  "places": 18682,
+  "bytes": 436670
+ },
+ "IR": {
+  "places": 38314,
+  "bytes": 826067
+ },
+ "IS": {
+  "places": 777,
+  "bytes": 18058
+ },
+ "IT": {
+  "places": 103651,
+  "bytes": 2215928
+ },
+ "JE": {
+  "places": 121,
+  "bytes": 2893
+ },
+ "JM": {
+  "places": 1245,
+  "bytes": 27224
+ },
+ "JO": {
+  "places": 1879,
+  "bytes": 42202
+ },
+ "JP": {
+  "places": 130487,
+  "bytes": 2785152
+ },
+ "KE": {
+  "places": 15585,
+  "bytes": 335701
+ },
+ "KG": {
+  "places": 3653,
+  "bytes": 90922
+ },
+ "KH": {
+  "places": 6007,
+  "bytes": 118646
+ },
+ "KI": {
+  "places": 116,
+  "bytes": 2904
+ },
+ "KM": {
+  "places": 370,
+  "bytes": 7862
+ },
+ "KN": {
+  "places": 185,
+  "bytes": 4371
+ },
+ "KP": {
+  "places": 1158,
+  "bytes": 22358
+ },
+ "KR": {
+  "places": 34746,
+  "bytes": 707460
+ },
+ "KW": {
+  "places": 2388,
+  "bytes": 55633
+ },
+ "KY": {
+  "places": 74,
+  "bytes": 1882
+ },
+ "KZ": {
+  "places": 7496,
+  "bytes": 177495
+ },
+ "LA": {
+  "places": 3087,
+  "bytes": 68785
+ },
+ "LB": {
+  "places": 3008,
+  "bytes": 61452
+ },
+ "LC": {
+  "places": 372,
+  "bytes": 8917
+ },
+ "LI": {
+  "places": 187,
+  "bytes": 4750
+ },
+ "LK": {
+  "places": 14040,
+  "bytes": 305203
+ },
+ "LR": {
+  "places": 1670,
+  "bytes": 34845
+ },
+ "LS": {
+  "places": 1718,
+  "bytes": 38530
+ },
+ "LT": {
+  "places": 3097,
+  "bytes": 82569
+ },
+ "LU": {
+  "places": 1688,
+  "bytes": 35351
+ },
+ "LV": {
+  "places": 2327,
+  "bytes": 56975
+ },
+ "LY": {
+  "places": 9033,
+  "bytes": 174974
+ },
+ "MA": {
+  "places": 10261,
+  "bytes": 241376
+ },
+ "MC": {
+  "places": 101,
+  "bytes": 2626
+ },
+ "MD": {
+  "places": 4154,
+  "bytes": 99446
+ },
+ "ME": {
+  "places": 1098,
+  "bytes": 24047
+ },
+ "MF": {
+  "places": 99,
+  "bytes": 2869
+ },
+ "MG": {
+  "places": 6037,
+  "bytes": 133950
+ },
+ "MH": {
+  "places": 39,
+  "bytes": 1149
+ },
+ "MK": {
+  "places": 2445,
+  "bytes": 52435
+ },
+ "ML": {
+  "places": 13321,
+  "bytes": 238646
+ },
+ "MM": {
+  "places": 25187,
+  "bytes": 465165
+ },
+ "MN": {
+  "places": 1251,
+  "bytes": 29293
+ },
+ "MO": {
+  "places": 318,
+  "bytes": 10682
+ },
+ "MP": {
+  "places": 39,
+  "bytes": 1200
+ },
+ "MR": {
+  "places": 1828,
+  "bytes": 36426
+ },
+ "MS": {
+  "places": 19,
+  "bytes": 557
+ },
+ "MT": {
+  "places": 613,
+  "bytes": 14547
+ },
+ "MU": {
+  "places": 647,
+  "bytes": 16223
+ },
+ "MV": {
+  "places": 423,
+  "bytes": 9486
+ },
+ "MW": {
+  "places": 1936,
+  "bytes": 41110
+ },
+ "MX": {
+  "places": 61362,
+  "bytes": 1356663
+ },
+ "MY": {
+  "places": 20587,
+  "bytes": 471753
+ },
+ "MZ": {
+  "places": 2357,
+  "bytes": 52560
+ },
+ "NA": {
+  "places": 2173,
+  "bytes": 50709
+ },
+ "NC": {
+  "places": 512,
+  "bytes": 12671
+ },
+ "NE": {
+  "places": 4100,
+  "bytes": 76468
+ },
+ "NF": {
+  "places": 10,
+  "bytes": 362
+ },
+ "NG": {
+  "places": 11336,
+  "bytes": 243322
+ },
+ "NI": {
+  "places": 2701,
+  "bytes": 61845
+ },
+ "NL": {
+  "places": 19692,
+  "bytes": 424928
+ },
+ "NO": {
+  "places": 7634,
+  "bytes": 166479
+ },
+ "NP": {
+  "places": 35836,
+  "bytes": 798787
+ },
+ "NR": {
+  "places": 12,
+  "bytes": 417
+ },
+ "NU": {
+  "places": 4,
+  "bytes": 164
+ },
+ "NZ": {
+  "places": 6827,
+  "bytes": 159330
+ },
+ "OM": {
+  "places": 3614,
+  "bytes": 68333
+ },
+ "PA": {
+  "places": 2592,
+  "bytes": 61996
+ },
+ "PE": {
+  "places": 53708,
+  "bytes": 1076391
+ },
+ "PF": {
+  "places": 539,
+  "bytes": 12349
+ },
+ "PG": {
+  "places": 7494,
+  "bytes": 159258
+ },
+ "PGA": {
+  "places": 3,
+  "bytes": 158
+ },
+ "PH": {
+  "places": 71451,
+  "bytes": 1625729
+ },
+ "PK": {
+  "places": 17969,
+  "bytes": 393594
+ },
+ "PL": {
+  "places": 50345,
+  "bytes": 1200392
+ },
+ "PM": {
+  "places": 15,
+  "bytes": 565
+ },
+ "PN": {
+  "places": 4,
+  "bytes": 143
+ },
+ "PR": {
+  "places": 2877,
+  "bytes": 67835
+ },
+ "PS": {
+  "places": 6703,
+  "bytes": 143479
+ },
+ "PT": {
+  "places": 22421,
+  "bytes": 487941
+ },
+ "PW": {
+  "places": 29,
+  "bytes": 784
+ },
+ "PY": {
+  "places": 6232,
+  "bytes": 148957
+ },
+ "QA": {
+  "places": 1070,
+  "bytes": 19638
+ },
+ "RO": {
+  "places": 22702,
+  "bytes": 499836
+ },
+ "RS": {
+  "places": 5575,
+  "bytes": 130385
+ },
+ "RU": {
+  "places": 93835,
+  "bytes": 2229100
+ },
+ "RW": {
+  "places": 2420,
+  "bytes": 51331
+ },
+ "SA": {
+  "places": 18399,
+  "bytes": 296903
+ },
+ "SB": {
+  "places": 151,
+  "bytes": 3475
+ },
+ "SC": {
+  "places": 96,
+  "bytes": 2685
+ },
+ "SD": {
+  "places": 6232,
+  "bytes": 110499
+ },
+ "SE": {
+  "places": 11953,
+  "bytes": 259057
+ },
+ "SG": {
+  "places": 1559,
+  "bytes": 37187
+ },
+ "SH": {
+  "places": 20,
+  "bytes": 646
+ },
+ "SI": {
+  "places": 5291,
+  "bytes": 115356
+ },
+ "SK": {
+  "places": 12354,
+  "bytes": 253220
+ },
+ "SL": {
+  "places": 2800,
+  "bytes": 52042
+ },
+ "SM": {
+  "places": 114,
+  "bytes": 2668
+ },
+ "SN": {
+  "places": 7021,
+  "bytes": 134949
+ },
+ "SO": {
+  "places": 1803,
+  "bytes": 29475
+ },
+ "SOL": {
+  "places": 222,
+  "bytes": 5318
+ },
+ "SR": {
+  "places": 443,
+  "bytes": 11295
+ },
+ "SS": {
+  "places": 873,
+  "bytes": 19712
+ },
+ "ST": {
+  "places": 98,
+  "bytes": 2527
+ },
+ "SV": {
+  "places": 2963,
+  "bytes": 70149
+ },
+ "SX": {
+  "places": 93,
+  "bytes": 2720
+ },
+ "SY": {
+  "places": 9336,
+  "bytes": 179884
+ },
+ "SZ": {
+  "places": 321,
+  "bytes": 7886
+ },
+ "TC": {
+  "places": 49,
+  "bytes": 1376
+ },
+ "TD": {
+  "places": 1259,
+  "bytes": 30723
+ },
+ "TF": {
+  "places": 9,
+  "bytes": 310
+ },
+ "TG": {
+  "places": 5690,
+  "bytes": 120152
+ },
+ "TH": {
+  "places": 41069,
+  "bytes": 875010
+ },
+ "TJ": {
+  "places": 1847,
+  "bytes": 42266
+ },
+ "TL": {
+  "places": 957,
+  "bytes": 22672
+ },
+ "TM": {
+  "places": 1276,
+  "bytes": 28560
+ },
+ "TN": {
+  "places": 5729,
+  "bytes": 127138
+ },
+ "TO": {
+  "places": 408,
+  "bytes": 7421
+ },
+ "TR": {
+  "places": 70288,
+  "bytes": 1326271
+ },
+ "TT": {
+  "places": 1252,
+  "bytes": 29973
+ },
+ "TV": {
+  "places": 19,
+  "bytes": 649
+ },
+ "TW": {
+  "places": 13741,
+  "bytes": 292201
+ },
+ "TZ": {
+  "places": 28691,
+  "bytes": 546763
+ },
+ "UA": {
+  "places": 35996,
+  "bytes": 863354
+ },
+ "UG": {
+  "places": 31861,
+  "bytes": 610442
+ },
+ "US": {
+  "places": 449378,
+  "bytes": 9597915
+ },
+ "USG": {
+  "places": 11,
+  "bytes": 193
+ },
+ "UY": {
+  "places": 4144,
+  "bytes": 91413
+ },
+ "UZ": {
+  "places": 13285,
+  "bytes": 300908
+ },
+ "VA": {
+  "places": 765,
+  "bytes": 19733
+ },
+ "VC": {
+  "places": 166,
+  "bytes": 4031
+ },
+ "VE": {
+  "places": 9152,
+  "bytes": 218889
+ },
+ "VG": {
+  "places": 47,
+  "bytes": 1326
+ },
+ "VI": {
+  "places": 105,
+  "bytes": 2779
+ },
+ "VN": {
+  "places": 16621,
+  "bytes": 390292
+ },
+ "VU": {
+  "places": 386,
+  "bytes": 8854
+ },
+ "WF": {
+  "places": 60,
+  "bytes": 1535
+ },
+ "WS": {
+  "places": 494,
+  "bytes": 9727
+ },
+ "WSB": {
+  "places": 164,
+  "bytes": 4359
+ },
+ "XK": {
+  "places": 1854,
+  "bytes": 41305
+ },
+ "YE": {
+  "places": 5403,
+  "bytes": 95624
+ },
+ "ZA": {
+  "places": 16864,
+  "bytes": 380266
+ },
+ "ZM": {
+  "places": 6237,
+  "bytes": 116937
+ },
+ "ZW": {
+  "places": 4465,
+  "bytes": 93756
+ }
+}
